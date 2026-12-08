@@ -8,8 +8,9 @@
 > * **評審主席**：謝宗震 博士
 > * **通知日期**：2026 年 10 月 22 日
 ## 🌐 線上系統體驗網址
-👉 點擊立即體驗：**[拍照即製造：無圖紙化零件重構系統](file:///C:/Users/candy/Downloads/index%20(1).html)**
+👉 點擊立即體驗：**[拍照即製造：無圖紙化零件重構系統](https://candynini95-maker.github.io/AI-/)**
 
+🔗 系統直接網址：https://candynini95-maker.github.io/AI-/
 ---
 
 ## 🏆 2026 AI 創意設計大賽｜獲獎晉級證明
