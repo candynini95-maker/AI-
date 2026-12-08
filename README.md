@@ -16,3 +16,9 @@
 ## 🏆 2026 AI 創意設計大賽｜獲獎晉級證明
 本專題作品經 TAIA 台灣人工智慧協會評審團初審，確定獲得 **「佳作」以上成績** 並獲邀進入決賽補件階段。
 <img width="1080" height="768" alt="Screenshot_2026-12-08-16-19-01-789_com google android apps nbu files-edit" src="https://github.com/user-attachments/assets/fe3fe72e-cd2d-4078-8440-89d8289b68c6" />
+
+## 🎬 系統實戰 Demo 影片
+
+點擊下方圖片觀看測試影片：
+
+[![系統實戰 Demo 影片](https://img.youtube.com/vi/https://youtu.be/48eIo6Thlac?si=0xNvjUJ_wcmDfQM2/0.jpg)](https://youtu.be/48eIo6Thlac?si=0xNvjUJ_wcmDfQM2)
