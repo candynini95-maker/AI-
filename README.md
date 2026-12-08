@@ -56,5 +56,5 @@
 )](https://youtu.be/48eIo6Thlac?si=0xNvjUJ_wcmDfQM2)
 
 ## 分工與具體貢獻
-江宜臻 Github 與程式碼生成、網頁設計
-陳新澔 主題發想與團隊報告
+>江宜臻 Github 與程式碼生成、網頁設計
+>陳新澔 主題發想與團隊報告
