@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>拍照即製造｜基於 VLM 與 Vibe Coding 之無圖紙化零件重構系統</title>
+  <title>拍照即刻製造｜基於 VLM 與 Vibe Coding 之無圖紙化零件重構系統</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     body { background-color: #0f172a; color: #f8fafc; font-family: 'Segoe UI', 'Microsoft JhengHei', sans-serif; }
