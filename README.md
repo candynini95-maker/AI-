@@ -21,4 +21,5 @@
 
 點擊下方圖片觀看測試影片：
 
-[![系統實戰 Demo 影片](https://img.youtube.com/vi/https://youtu.be/48eIo6Thlac?si=0xNvjUJ_wcmDfQM2/0.jpg)](https://youtu.be/48eIo6Thlac?si=0xNvjUJ_wcmDfQM2)
+[![系統實戰 Demo 影片](https://img.youtube.com/vi/<img width="950" height="549" alt="image" src="https://github.com/user-attachments/assets/2b617354-6d2d-4e9a-b920-26c0fa566dc0" />
+)](https://youtu.be/48eIo6Thlac?si=0xNvjUJ_wcmDfQM2)
